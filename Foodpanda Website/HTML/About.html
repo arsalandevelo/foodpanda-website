@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hero Section</title>
+  <link rel="stylesheet" href="/Foodpanda Website/Css/about.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+<nav class="navbar">
+  <!-- Logo -->
+  <a href="/Foodpanda Website/HTML/index.html" class="logo">
+    <img src="/Foodpanda Website/Assts/foodpanda-logo-RGB-horizontal.png" alt="Foodpanda">
+  </a>
+
+  <!-- Menu -->
+  <ul class="nav-menu">
+    <li><a href="/Foodpanda Website/HTML/index.html">Home</a></li>
+    <li><a href="/Foodpanda Website/HTML/About.html" class="active">About</a></li>
+    <li><a href="/Foodpanda Website/HTML/News.html">Newsroom</a></li>
+    <li><a href="/Foodpanda Website/HTML/patners.html">Partners</a></li>
+    <li><a href="/Foodpanda Website/HTML/ads.html">panda ads</a></li>
+    <li><a href="/Foodpanda Website/HTML/contact.html">Contact</a></li>
+    <li><a href="/Foodpanda Website/HTML/career.html">Careers</a></li>
+  </ul>
+
+  <div class="nav-actions">
+
+  <!-- Location Dropdown -->
+  <div class="location-dropdown">
+    <button class="location-btn" id="locationBtn">
+      Choose location
+    </button>
+
+    <ul class="dropdown-menu" id="dropdownMenu">
+      <li><a href="#">Bangladesh</a></li>
+      <li><a href="#">Cambodia</a></li>
+      <li><a href="#">Hong Kong</a></li>
+      <li><a href="#">Laos</a></li>
+      <li><a href="#">Malaysia</a></li>
+      <li><a href="#">Myanmar</a></li>
+      <li><a href="#">Pakistan</a></li>
+      <li><a href="#">Philippines</a></li>
+      <li><a href="#">Singapore</a></li>
+      <li><a href="#">Taiwan</a></li>
+      <li><a href="#">Thailand</a></li>
+    </ul>
+  </div>
+
+  <button class="search-btn" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+
+  <!-- Hamburger -->
+  <button class="hamburger" aria-label="Menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+</div>
+</nav>
+
+
+    <!-- hero section banner -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+
+  <div class="hero-content">
+    <h1>
+      About<br>
+      foodpanda<br>
+    </h1>
+  </div>
+</section>
+
+<section class="content-section">
+    <h2>From food delivery to your <br> daily convenience companion.</h2>
+    <br>
+    <p>A subsidiary of Delivery Hero, foodpanda launched in Singapore in 2014 as a food delivery <br> platform.  Dedicated to helping customers get their tasty favourites fast, it quickly won the <br> hearts and minds of customers in APAC.</p>
+    <br>
+    <p>Powered by tech and operational excellence, foodpanda has been growing its quick- <br>commerce footprint in more than 400 cities across 11 markets in Asia – Singapore, Hong <br> Kong, Thailand, Malaysia, Pakistan, Taiwan, Philippines, Bangladesh, Laos, Cambodia, and <br> Myanmar. </p>
+    <br>
+    <p>Thanks to dedicated partners, riders, and a team united by shared values,  foodpanda is <br> now providing millions with a convenient way to get food and groceries in a few taps.</p>
+    <br>
+</section>
+
+<!-- carsoul section -->
+
+
+
+<!-- Our values section -->
+
+<section class="values-carousel">
+    <div class="container">
+        <h1 class="main-heading"><b>Our values</b></h1>
+
+        <div class="value-buttons">
+            <button class="btn-value active" onclick="setSlide(0)">prioritise, decide, deliver</button>
+            <button class="btn-value" onclick="setSlide(1)">start with customer, end with customer</button>
+            <button class="btn-value" onclick="setSlide(2)">own it end-to-end</button>
+            <button class="btn-value" onclick="setSlide(3)">challenge the status quo</button>
+            <button class="btn-value" onclick="setSlide(4)">we before me</button>
+            <button class="btn-value" onclick="setSlide(5)">plan for tomorrow, focus on today</button>
+        </div>
+
+        <div class="slider-window">
+            <div class="slider-track" id="valueTrack">
+                <div class="value-slide">
+                    <div class="content">
+                        <h2>prioritise, decide, deliver</h2>
+                        <p>We are disciplined about focusing on what matters. When we face uncertainty, we put considered thought behind our actions and continue to deliver.</p>
+                    </div>
+                    <div class="image"><img src="/Foodpanda Website/Assts/02_prioritise-decide_deliver__500x500.webp" alt="Value 1"></div>
+                </div>
+
+                <div class="value-slide">
+                    <div class="content">
+                        <h2>start with customer, end with customer</h2>
+                        <p>We want our consumers, vendors, riders, and employees to keep coming back to the product, service, and experience we create.</p>
+                    </div>
+                    <div class="image"><img src="/Foodpanda Website/Assts/01_start-with-customer-end-with-customer_500x500.webp" alt="Value 2"></div>
+                </div>
+
+                <div class="value-slide">
+                    <div class="content">
+                        <h2>own it end-to-end</h2>
+                        <p>We take pride in our work by delivering on our commitments. We bridge the gap, collaborate and seek out resources to get the job done.</p>
+                    </div>
+                    <div class="image"><img src="/Foodpanda Website/Assts/03_own-it-end-to-end__500x500.webp" alt="Value 3"></div>
+                </div>
+
+                <div class="value-slide">
+                    <div class="content">
+                        <h2>challenge the status quo</h2>
+                        <p>Our environment is ever-changing and we meet these changes head-on by adopting a progress-driven mindset.</p>
+                    </div>
+                    <div class="image"><img src="/Foodpanda Website/Assts/04_challenge-the-status-quo__500x500.webp" alt="Value 4"></div>
+                </div>
+
+                <div class="value-slide">
+                    <div class="content">
+                        <h2>we before me</h2>
+                        <p>Although we can make a difference individually, we will go further, accomplish more and touch more lives if we do it as one team.</p>
+                    </div>
+                    <div class="image"><img src="/Foodpanda Website/Assts/05_we-before-me__500x500.webp" alt="Value 5"></div>
+                </div>
+
+                <div class="value-slide">
+                    <div class="content">
+                        <h2>plan for tomorrow, focus on today</h2>
+                        <p>We value diverse inputs, we push the envelope to open up possibilities for innovation, growth and ultimately staying ahead.</p>
+                    </div>
+                    <div class="image"><img src="/Foodpanda Website/Assts/06_plan-for-tomorrow-focus-on-today__500x500.webp" alt="Value 6"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Jobs section -->
+
+<section class="join-section">
+  <div class="join-container">
+
+    <!-- Left Content -->
+    <div class="join-content">
+      <h2>Join the panda team!</h2>
+
+      <p>
+        Hungry for growth? There’s a seat at our table! We’re looking for the best
+        in tech, marketing, sales, logistics, account management and more.
+        Explore career opportunities at foodpanda now.
+      </p>
+
+      <a href="#" class="join-btn">view jobs</a>
+    </div>
+
+    <!-- Right Image -->
+    <div class="join-image">
+      <img src="/Foodpanda Website/Assts/fp-home-3-768x512.webp" alt="Join the panda team">
+    </div>
+
+  </div>
+</section>
+
+<!-- footer section  -->
+
+<footer class="site-footer">
+  <div class="footer-container">
+    <div class="footer-column brand-col">
+      <h2 class="logo"><img src="/Foodpanda Website/Assts/foodpanda-logo-RGB-horizontal.png" alt=""></h2>
+    </div>
+
+    <div class="footer-column">
+      <h3>Navigate</h3>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Newsroom</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column">
+      <h3>Collaborate</h3>
+      <ul>
+        <li><a href="#">Explore careers</a></li>
+        <li><a href="#">Become a rider</a></li>
+        <li><a href="#">Feed your team</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-column-social-col">
+      <h3>Follow us on</h3>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+
+  <hr class="footer-divider">
+
+  <div class="footer-bottom">
+    <div class="copyright">
+      Copyright © 2025 <a href="https://www.foodpanda.com" target="_blank" >foodpanda</a>
+    </div>
+    <div class="privacy">
+      <a href="#">Privacy Policy</a>
+    </div>
+  </div>
+</footer>
+
+
+</body>
+<script src="/Foodpanda Website/Javascript/about.js"></script>
+</html>

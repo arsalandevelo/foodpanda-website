@@ -1,0 +1,592 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  line-height: 1.6;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  height: 72px;
+  padding: 0 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-bottom: 1px solid #ededed;
+  position: sticky;
+  top: 0;
+  z-index: 9999;
+}
+
+
+.logo img {
+  height: 120px;
+  width: auto;
+}
+
+
+
+/* Menu */
+.nav-menu {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-menu a {
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 600;
+  color: #000;
+  position: relative;
+}
+
+.nav-menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background: #ff2b85;
+  transition: width 0.25s ease;
+}
+
+.nav-menu a:hover,
+.nav-menu a.active {
+  color: #ff2b85;
+}
+
+.nav-menu a:hover::after,
+.nav-menu a.active::after {
+  width: 100%;
+}
+
+/* Actions */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-btn {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.location-btn {
+  background: #ff2b85;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.location-btn:hover {
+  background: #e02675;
+}
+
+/* Dropdown */
+.location-dropdown {
+  position: relative;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 48px;
+  right: 0;
+  width: 220px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+  list-style: none;
+  padding: 8px 0;
+  display: none;
+  z-index: 1000;
+}
+
+.dropdown-menu.show {
+  display: block;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 10px 16px;
+  font-size: 14px;
+  color: #000;
+  text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+  background: #f7f7f7;
+}
+
+/* Hamburger */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.hamburger span {
+  width: 22px;
+  height: 2px;
+  background: #000;
+}
+
+:root {
+    --panda-pink: #ff2b85;
+    --text-dark: #333333;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Section 1: Hero Banner */
+.hero-banner {
+    position: relative;
+    height: 450px;
+    background-image: linear-gradient(rgba(0,0,0,0.2), rgba(0,0,0,0.2)), url('../Assts/join-panda-partner-to-grow-restaurant-sales.png'); /* Replace with your image path */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 0 10%;
+}
+
+.hero-content h1 {
+    color: #ffffff;
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    letter-spacing: -1px;
+}
+
+.btn-partner {
+    display: inline-block;
+    background-color: var(--panda-pink);
+    color: white;
+    padding: 12px 24px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: background 0.3s ease;
+}
+
+.btn-partner:hover {
+    background-color: #e02674;
+}
+
+/* Section 2: Info Section */
+.info-section {
+    padding: 80px 20px;
+    background-color: #f7f7f7;
+    text-align: center;
+}
+
+.info-section .container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.info-section h2 {
+    font-size: 2.2rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #000;
+}
+
+.info-section p {
+    font-size: 1.05rem;
+    line-height: 1.6;
+    color: #333;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+:root {
+    --panda-pink: #d70f64;
+    --bg-gray: #fff;
+}
+
+body { font-family: 'Arial', sans-serif; background: #fff; margin: 0; }
+
+.carousel-container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* Button Navigation */
+.button-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    margin-bottom: 40px;
+}
+
+.country-btn {
+    padding: 10px 25px;
+    border: 2px solid var(--panda-pink);
+    border-radius: 25px;
+    background: white;
+    color: var(--panda-pink);
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.country-btn.active {
+    background: #000;
+    color: #fff;
+    border-color: #000;
+}
+
+/* Carousel Viewport */
+.carousel-viewport {
+    width: 100%;
+    overflow: hidden; /* Clips the other 9 slides */
+    border-radius: 15px;
+}
+
+.slides-track {
+    display: flex;
+    width: 1000%; /* Space for 10 slides (100% * 10) */
+    transition: transform 0.6s cubic-bezier(0.65, 0, 0.35, 1);
+}
+
+.slide {
+    width: 10%; /* Each slide is 1/10th of the track */
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    background: var(--bg-gray);
+    padding: 40px;
+   margin-left: 100px;
+   margin-left: 100px;
+   
+}
+
+.slide-content { flex: 1; }
+.slide-content h2 { font-size: 2.5rem; margin-bottom: 20px; color: #333; }
+.slide-content p { font-size: 1.1rem; line-height: 1.6; margin-bottom: 30px; }
+
+.slide-image {
+    flex: 1;
+    height: 400px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+}
+
+.cta-btn {
+    background: var(--panda-pink);
+    color: white;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+.benefits-section {
+    padding: 60px 20px;
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #000;
+}
+
+.cards-wrapper {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.benefit-card {
+    position: relative;
+    flex: 1;
+    min-width: 250px;
+    aspect-ratio: 3 / 4; /* Maintains the vertical rectangular shape */
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-start; /* Aligns text to the top */
+    padding: 30px;
+}
+
+/* Dark overlay to make white text readable */
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.5) 0%, rgba(0,0,0,0) 50%);
+    z-index: 1;
+}
+
+.benefit-card h3 {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+.how-it-works {
+    background-color: #f3f3f3; /* Light gray background from image */
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 50px;
+    color: #000;
+}
+
+.steps-grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.step-card {
+    background: #ffffff;
+    flex: 1;
+    min-width: 250px;
+    max-width: 280px;
+    padding: 40px 25px;
+    border-radius: 15px; /* Smooth rounded corners */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); /* Subtle shadow */
+}
+
+.icon-box {
+    height: 80px;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-box img {
+    max-height: 100%;
+}
+
+.step-number {
+    font-size: 1.8rem;
+    font-weight: 900;
+    margin-bottom: 15px;
+    color: #000;
+}
+
+.step-card p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #000;
+    font-weight: 600; /* Medium-Bold text as seen in screenshot */
+}
+
+/* footer */
+.site-footer {
+  background: #000;
+  color: #fff;
+  padding: 60px 20px 30px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.footer-column h3 {
+  margin-bottom: 20px;
+ transition: text-decoration 0.3s ease;
+}
+
+.footer-column h3:hover{
+  text-decoration: underline;
+}
+
+.footer-column ul {
+  list-style: none;
+}
+
+.footer-column a {
+  color: #fff;
+  text-decoration: none;
+   transition: text-decoration 0.3s ease;
+}
+
+.footer-column a:hover{
+  text-decoration: underline;
+}
+
+.footer-column-social-col a{
+  text-decoration: none;
+  color: #fff;
+}
+
+.footer-divider {
+  border-top: 1px solid #333;
+  margin: 40px 0;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  text-decoration: none;
+  color: #fff;
+}
+
+.copyright a , .privacy a{
+  text-decoration: none;
+  color: #fff;
+}
+
+
+/* Mobile Responsiveness */
+@media (max-width: 992px) {
+    .step-card {
+        flex: 0 0 calc(50% - 20px);
+        max-width: none;
+    }
+}
+
+@media (max-width: 576px) {
+    .step-card {
+        flex: 0 0 100%;
+    }
+    .section-title {
+        font-size: 1.8rem;
+    }
+}
+
+/* Responsive view for mobile */
+@media (max-width: 768px) {
+    .benefit-card {
+        flex: 0 0 calc(50% - 10px); /* 2 cards per row on tablets */
+    }
+    .section-title {
+        font-size: 1.8rem;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .benefit-card {
+        flex: 0 0 100%; /* 1 card per row on small phones */
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+    .info-section h2 {
+        font-size: 1.8rem;
+    }
+}
+
+/* Responsive */
+
+@media (max-width: 900px) {
+  .nav-menu  {
+    display: none;
+    position: absolute;
+    top: 72px;
+    left: 0;
+    width: 100%;
+    flex-direction: column;
+    background: #fff;
+   padding-bottom: 25px;
+    padding-left: 25px;
+    padding-top: 10px;
+    gap: 20px;
+  }
+
+  .nav-menu.show {
+    display: flex;
+    
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .location-btn,
+  .search-btn {
+    display: none;
+  }
+}
